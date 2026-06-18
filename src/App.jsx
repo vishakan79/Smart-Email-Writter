@@ -30,7 +30,7 @@ function App() {
         'https://email-writer-sb-3-mgew.onrender.com/api/email/generate'
 ,
         {
-          emailcontent: emailContent, // ✅ FIXED KEY
+          emailcontent: emailContent, 
           tone: tone
         },
         {
@@ -113,7 +113,7 @@ function App() {
             multiline
             rows={6}
             value={generatedReply}
-            inputProps={{ readOnly: true }} // ✅ FIXED
+            inputProps={{ readOnly: true }} 
           />
 
           <Button
